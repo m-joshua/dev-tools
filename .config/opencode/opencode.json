@@ -1,0 +1,15 @@
+{
+  "mcp": {
+    "servers": {
+      "clickup-sdc": {
+        "type": "remote",
+        "url": "https://mcp.clickup.com/mcp"
+      },
+      "clickup-intelimina": {
+        "type": "remote",
+        "url": "https://mcp.clickup.com/mcp"
+      }
+    }
+  },
+  "plugins": []
+}
